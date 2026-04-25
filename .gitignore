@@ -1,0 +1,34 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+/dist
+/.vite
+
+# Go
+**/vendor/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+**/*.log
+**/*.env
+.env
+
+# Docker
+docker-compose.override.yml
+**/*.pid
+**/*.swp
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.DS_Store
